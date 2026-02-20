@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+aiokafka
+python-dotenv
+sqlalchemy
+asyncpg
+httpx
